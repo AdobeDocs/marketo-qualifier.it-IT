@@ -21,9 +21,9 @@ level_v2:
 topic_v2:
   - id: bbbea26f-9621-49eb-9ab8-e06fb3bbce8c
     internal-label: Artificial intelligence
-source-git-commit: df256cf271296b82fab2ed10725a0d6bd165e05b
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '553'
+source-wordcount: '555'
 ht-degree: 17%
 ---
 
@@ -39,7 +39,7 @@ L&#39;app fa parte della famiglia di prodotti [!DNL Marketo], insieme a [!DNL Ma
 * **Crea elenchi di destinazione con [Pubblico avanzato (Beta)](smart-audience.md)** descrivendo gli account in linguaggio semplice, aggiungendo dati CRM e segnali di crescita e rivedendo i lead con punteggio per un flusso di lavoro in uscita.
 * **Crea flussi di lavoro in uscita basati su obiettivi** in cui AI propone una cadenza e redige e-mail personalizzate per ogni potenziale cliente.
 * **Elabora l&#39;estensione in una coda** per le chiamate telefoniche, le e-mail LinkedIn e le revisioni e-mail.
-* **Prenota automaticamente le riunioni** collegando il calendario e inserendo un collegamento di prenotazione personale nella cadenza.
+* **Prenota le riunioni automaticamente** connettendo il calendario. Il collegamento di prenotazione personale viene aggiunto alle e-mail di sensibilizzazione per te.
 * **Informa l&#39;impegno di IA con i tuoi materiali** creando un playbook nel Knowledge Center.
 * **Fai domande in linguaggio naturale** con la chat basata su IA, che utilizza i tuoi dati di gestione delle relazioni con i clienti, il coinvolgimento e il Knowledge Center.
 * **Tieni traccia delle prestazioni di outreach** con rapporti e-mail e prenotazione riunioni.

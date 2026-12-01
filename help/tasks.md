@@ -19,9 +19,9 @@ level_v2:
 topic_v2:
   - id: b5520579-b31f-4df7-9281-f0d9f91e2edc
     internal-label: Customer engagement
-source-git-commit: adcfe279f38ca319589612820351c48af750bad9
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '1172'
+source-wordcount: '1225'
 ht-degree: 0%
 ---
 
@@ -75,6 +75,8 @@ Nell’intestazione del pannello di lavoro sono disponibili due azioni:
 
 * **[!UICONTROL Contrassegna come completato]**. Utilizzare questa azione dopo aver eseguito la chiamata, inviato InMail o esaminato le e-mail. La coda avanza all&#39;operazione successiva.
 * **[!UICONTROL Ignora]** - Utilizza questa azione quando non riesci a completare il passaggio ma desideri mantenere il prospect nel flusso di lavoro in uscita. Il prospect avanza al passaggio successivo.
+
+Quando [sincronizzazione attività](integrations.md#configure-activity-sync-outbound-mapping) è attiva, contrassegnando una telefonata o un&#39;attività LinkedInMail completata viene registrata automaticamente un&#39;attività **[!UICONTROL Chiamata telefonica di vendita]** o **[!UICONTROL Attività LinkedIn di vendita]** per la persona corrispondente in [!DNL Marketo Engage]. L’attività include il nome del flusso di lavoro in uscita, il rappresentante e le note di chiamata o il contenuto InMail. Non è necessario registrare l’attività separatamente.
 
 Le attività di telefonata e LinkedInMail possono essere ignorate automaticamente se rimangono aperte oltre la soglia configurata. Un salto automatico fa avanzare il prospect attraverso la cadenza e non influisce sui punti di contatto e-mail pianificati.
 

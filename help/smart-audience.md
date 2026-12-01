@@ -4,9 +4,9 @@ description: Scopri come utilizzare Smart audience (Beta) per creare elenchi di 
 feature: Agentic AI, Sales Insights, Account Journeys
 role: User
 badgeBeta: label="Beta" type="Informative"
-source-git-commit: 633ca975d4fe58bdcc84caf633049ae1190b0f56
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '1313'
+source-wordcount: '1351'
 ht-degree: 0%
 ---
 
@@ -46,6 +46,9 @@ La richiesta può includere i seguenti criteri:
 | Proprietà | Account o account assegnati a un proprietario con nome |
 | Pipeline | Account con o senza opportunità aperta, soggetti ai [limiti Salesforce](#current-scope-and-limits) |
 | Dettagli dell’account | Nome, sito Web o dominio e numero di account |
+| Campi del tuo account CRM | Campi personalizzati e valori dell’elenco di selezione della tua organizzazione, ad esempio i valori utilizzati in Industria |
+
+Per Salesforce e Microsoft Dynamics 365, le descrizioni dell’account utilizzano i campi dell’account CRM dell’organizzazione, inclusi i campi personalizzati. Utilizza i valori dell’elenco a discesa utilizzati dalla tua organizzazione, anche se differiscono dai nomi di settore più comuni.
 
 Altre richieste di esempio includono:
 
@@ -152,7 +155,6 @@ L’aggiunta di lead non sostituisce la revisione e l’approvazione delle e-mai
 Durante il Beta, tieni presente i seguenti limiti:
 
 * Richiedi una colonna o un segnale per richiesta.
-* Il pubblico avanzato utilizza i campi dell’account CRM standard. I campi CRM personalizzati non sono supportati.
 * Il filtro in base ai prodotti di cui è proprietario un account non è supportato.
 * Per Salesforce, non è disponibile la ricerca di account con un’opportunità aperta. Trovare account senza opportunità aperta funziona con entrambi i CRM.
 * Per Salesforce, non sono disponibili richieste di assunzione per un ruolo specifico, ad esempio rappresentanti commerciali.

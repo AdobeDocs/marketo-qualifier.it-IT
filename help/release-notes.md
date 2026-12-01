@@ -9,15 +9,22 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: adcfe279f38ca319589612820351c48af750bad9
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '821'
-ht-degree: 10%
+source-wordcount: '1069'
+ht-degree: 9%
 ---
 # Note sulla versione di [!DNL Adobe Marketo Qualifier]
 
 ## Versione di novembre 2026
 
+* Mostra i dettagli dei contatti collegati di ciascun lead nell’elenco Lead, filtra i lead in base ai campi contatto e account e personalizza le e-mail ai lead con token di contatto e account. [Ulteriori informazioni](prospects.md#show-contact-details-in-the-leads-list).
+* Seleziona i potenziali clienti in blocco quando li aggiungi a un flusso di lavoro in uscita o ne approvi le e-mail. Usa Maiusc + clic per selezionare un intervallo durante l’aggiunta di prospect. [Ulteriori informazioni](outbound-workflows.md#step-5-add-prospects-and-start-email-generation).
+* Le riunioni prenotate, LinkedInMails e le telefonate da flussi di lavoro in uscita vengono ora visualizzate come attività in [!DNL Marketo Engage], pertanto gli addetti al marketing possono utilizzarle in elenchi smart, trigger e report. [Ulteriori informazioni](integrations.md#configure-activity-sync-outbound-mapping).
+* Descrivi gli account Smart audience (Beta) con i campi del tuo account CRM, inclusi i campi personalizzati e i valori della lista di selezione della tua organizzazione, ad esempio Industria. [Ulteriori informazioni](smart-audience.md#describe-and-preview-accounts).
+* Per trovare rapidamente i risultati dell’e-mail di un rappresentante, cerca i membri del gruppo nella scheda E-mail delle prestazioni in uscita. [Ulteriori informazioni](performance.md#emails-tab).
+* I potenziali clienti prenotano ora le riunioni nella pagina di prenotazione in [!DNL Adobe Marketo Qualifier], con gli orari di apertura dal calendario di Outlook o Google visualizzati nel relativo fuso orario. Il collegamento di prenotazione viene aggiunto alle e-mail di sensibilizzazione per te, ogni prenotazione viene conteggiata, comprese le prenotazioni da e-mail inoltrate, e le riunioni prenotate vengono elencate in un unico luogo. [Ulteriori informazioni](outbound-workflows.md#meeting-booking).
+* I campi CRM che si collegano a un altro record, come Proprietario, Creato da, Campaign e Account principale, ora mostrano il nome del record negli elenchi dei potenziali clienti, nelle pagine dei potenziali clienti e nella personalizzazione delle e-mail. Gli amministratori possono rendere filtrabili i campi collegati e i campi numerici, in modo che i rappresentanti possano filtrare i potenziali clienti per nome, filtrare i contatti in base ai record collegati del proprio account e filtrare in base a numeri quali No. dei dipendenti. [Ulteriori informazioni](prospects.md#filter-and-find-prospects).
 * Invia lead da [!DNL Marketo Engage] a [!DNL Marketo Qualifier] aggiungendo il passaggio di flusso **[!UICONTROL Invia a Marketo Qualifier]** a qualsiasi Smart Campaign in batch o trigger, senza webhook o credenziali API da configurare. I lead che corrispondono a un flusso di lavoro in uscita vengono consigliati al proprietario per la revisione. [Ulteriori informazioni](marketing-highlights-setup.md).
 * Descrivi chi desideri raggiungere in linguaggio semplice e trasformalo in filtri per lead e contatti del CRM, utilizza ogni filtro Lead e Contatti nel targeting del flusso di lavoro in uscita e visualizza in anteprima i potenziali clienti corrispondenti prima di salvare. [Ulteriori informazioni](outbound-workflows.md#step-2-configure-targeting-filters).
 * Filtra i potenziali clienti per diversi valori alla volta in campi di testo, ad esempio Titolo processo e E-mail, con un massimo di cinque valori per filtro. [Ulteriori informazioni](prospects.md#filter-and-find-prospects).
