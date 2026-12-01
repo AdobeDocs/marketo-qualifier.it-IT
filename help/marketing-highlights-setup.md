@@ -21,9 +21,9 @@ level_v2:
 topic_v2:
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
-source-git-commit: adcfe279f38ca319589612820351c48af750bad9
+source-git-commit: 2185b47c53a2382dc2e6baa8bf62bb3118c4410a
 workflow-type: tm+mt
-source-wordcount: '1011'
+source-wordcount: '1010'
 ht-degree: 2%
 ---
 
@@ -33,10 +33,10 @@ Invia lead da [!DNL Adobe Marketo Engage] a [!DNL Adobe Marketo Qualifier] aggiu
 
 Il passaggio di flusso funziona con entrambi i tipi di Smart Campaign:
 
-* **Attivare le campagne** invia il coinvolgimento man mano che si verifica, ad esempio aperture e clic delle e-mail, clic sui collegamenti, riempimenti di moduli e visite alle pagine Web.
+* **Attivare le campagne** invia il coinvolgimento man mano che si verifica, ad esempio aperture di e-mail, clic sui collegamenti, riempimenti di moduli o visite alle pagine Web.
 * **Le campagne batch** inviano i lead qualificati ogni volta che viene eseguita la campagna.
 
-Quando un lead corrisponde ai criteri di targeting di un flusso di lavoro in uscita, Marketo Qualifier consiglia il lead al relativo proprietario nel CRM connesso. Il rappresentante proprietario rivede e approva il lead prima dell’iscrizione e della sensibilizzazione. I lead non vengono iscritti automaticamente.
+Quando un lead corrisponde ai criteri di targeting di un flusso di lavoro in uscita, Marketo Qualifier consiglia il lead al relativo proprietario nel CRM connesso. Il rappresentante assegnato rivede e approva il lead prima dell’iscrizione e dell’estensione. I lead non vengono iscritti automaticamente.
 
 Marketing Highlights è disponibile in tutte le aree di produzione: Nord America, EMEA e Australia.
 
@@ -45,11 +45,11 @@ Marketing Highlights è disponibile in tutte le aree di produzione: Nord America
 Conferma questi prerequisiti prima di aggiungere il passaggio di flusso:
 
 * Un amministratore di Marketo ha attivato **[!UICONTROL Invia a Marketo Qualifier]** per la tua istanza di Marketo Engage in **[!UICONTROL Amministratore]**.
-* Marketo Qualifier è [connesso a Salesforce o Microsoft Dynamics 365](getting-started.md#connect-your-crm), pertanto ogni lead può corrispondere al relativo proprietario CRM.
+* Marketo Qualifier è [connesso a Salesforce o Microsoft Dynamics 365](getting-started.md#connect-your-crm), pertanto ogni lead può corrispondere al proprietario del CRM.
 
 >[!IMPORTANT]
 >
->Il passaggio di flusso **[!UICONTROL Invia a Marketo Qualifier]** non richiede un webhook, un URL di endpoint o credenziali API. Non è necessario accedere al Adobe Developer Console per utilizzarlo. Se il passaggio di flusso non è disponibile, contatta l’amministratore di Marketo.
+>Il passaggio di flusso **[!UICONTROL Invia a Marketo Qualifier]** non richiede un webhook, un URL di endpoint o credenziali API. Per utilizzarlo, non è necessario accedere al Adobe Developer Console. Se il passaggio di flusso non è disponibile, contatta l’amministratore di Marketo.
 
 ## Inviare lead con una campagna avanzata {#send-leads-with-a-smart-campaign}
 
@@ -65,7 +65,7 @@ Utilizza una campagna avanzata esistente o creane una per i lead e le attività 
 1. Attiva la campagna trigger oppure esegui o pianifica la campagna batch.
 1. In Marketo Qualifier, apri **[!UICONTROL Potenziali]** > **[!UICONTROL Elementi di rilievo marketing]** per esaminare i lead e la loro attività.
 
-   L&#39;attività mostra come è arrivato un lead, ad esempio **[!UICONTROL Aggiunto da una campagna batch]**.
+   L&#39;attività mostra l&#39;arrivo di un lead, ad esempio **[!UICONTROL Aggiunto dalla campagna batch]**.
 
 I lead che corrispondono ai criteri di targeting di un flusso di lavoro in uscita sono consigliati solo al proprietario del sistema di gestione delle relazioni con i clienti. Per rivedere i consigli, apri **[!UICONTROL Attività]** > **[!UICONTROL Suggerimenti agente]**. Consulta [Ottieni consigli dagli elementi di rilievo del marketing](outbound-workflows.md#automatically-enroll-prospects-from-marketing-highlights) e [suggerimenti agenti](tasks.md#agent-suggestions).
 
@@ -89,7 +89,7 @@ Per creare le credenziali:
 1. Seleziona **[!UICONTROL Aggiungi API]**, seleziona **[!UICONTROL API Experience Platform]**, quindi seleziona **[!UICONTROL Avanti]**.
 1. Scegli **[!UICONTROL OAuth Server-to-Server]** come tipo di autenticazione, quindi seleziona **[!UICONTROL Next]**.
 
-   **[!UICONTROL Server-to-Server OAuth]** consente a [!DNL Marketo] di chiamare l&#39;API Marketo Qualifier direttamente dal server, senza richiedere a una persona di accedere.
+   **[!UICONTROL Server-to-Server OAuth]** Consenti a [!DNL Marketo] di chiamare l&#39;API Marketo Qualifier direttamente dal server, senza richiedere l&#39;accesso a un utente.
 
 1. Immettere un nome di credenziali di almeno 45 caratteri, ad esempio `Marketo Qualifier Marketing Highlights Creds`.
 1. Per associare il profilo prodotto, selezionarlo, quindi selezionare **[!UICONTROL Salva API configurata]**.
@@ -97,7 +97,7 @@ Per creare le credenziali:
 
 >[!WARNING]
 >
->Mantieni il segreto client privato. Considerala come una password e non inviarla tramite e-mail. Utilizza il canale sicuro approvato della tua organizzazione per condividerlo con chiunque configuri il webhook.
+>Mantieni il segreto client privato. Consideralo come una password e non inviarlo tramite e-mail. Utilizza il canale sicuro approvato della tua organizzazione per condividerlo con chiunque configuri il webhook.
 
 ### Parte B: Raccogliere endpoint e identificatori {#part-b-gather-your-endpoint-and-identifiers}
 

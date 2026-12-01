@@ -22,9 +22,9 @@ level_v2:
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
-source-git-commit: fcdc5d36cbb1500cf984e1439291aa8dbf17b72b
+source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
 workflow-type: tm+mt
-source-wordcount: '404'
+source-wordcount: '477'
 ht-degree: 0%
 ---
 
@@ -60,7 +60,7 @@ La scheda **[!UICONTROL E-mail]** riporta il volume e l&#39;efficacia delle e-ma
 
 * **Tessere**: frequenza di apertura e di clic, mostrate per impostazione predefinita in modo che le prestazioni siano comparabili tra le campagne di diversi volumi. Per visualizzare i conteggi non elaborati delle e-mail inviate, aperte, su cui si è fatto clic e a cui è stata inviata una risposta, seleziona l’opzione (Mostra/nascondi messaggi non elaborati).
 * **Grafico dell&#39;andamento settimanale delle e-mail**: attività e-mail per settimana.
-* Tabella delle prestazioni delle e-mail per rappresentante.
+* Tabella delle prestazioni delle e-mail per rappresentante. Cerca nella tabella un membro del team per trovare i risultati delle e-mail senza scorrere l’elenco completo.
 
 Marketo Qualifier assegna stati separati alle risposte e ai messaggi non recapitati fuori sede in modo da poterli distinguere dal coinvolgimento del potenziale cliente.
 
@@ -80,7 +80,11 @@ La scheda **[!UICONTROL Attività]** riporta l&#39;estensione manuale:
 * **Grafico di tendenza delle metriche della campagna**: KPI della campagna nel periodo di tempo selezionato.
 * Tabella **[!UICONTROL Campagne]**: e-mail, riunione, chiamata e attività messaggio LinkedIn per ogni campagna. Per visualizzare i dettagli a livello di rappresentante di una campagna, espandi la relativa riga.
 
-Per informazioni sulla generazione delle prenotazioni, vedere [Prenotazione riunione](outbound-workflows.md#meeting-booking).
+## Riunioni prenotate
+
+**[!UICONTROL Le riunioni prenotate]** contano le prenotazioni effettuate sulle pagine di prenotazione personali dei rappresentanti, incluse le prenotazioni effettuate tramite collegamenti inoltrati. Ogni prenotazione è collegata al flusso di lavoro in uscita e al relativo rappresentante. Se un potenziale cliente inoltra l’e-mail di un rappresentante e un collega prenota attraverso il collegamento, la prenotazione viene conteggiata per quel rappresentante.
+
+Consulta [Prenotazione riunione](outbound-workflows.md#meeting-booking) per l&#39;esperienza di prenotazione e l&#39;elenco delle riunioni prenotate.
 
 >[!MORELIKETHIS]
 >
