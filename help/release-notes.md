@@ -9,12 +9,19 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: 1b13b182b776816186d45362d06076d94d69eb68
 workflow-type: tm+mt
-source-wordcount: '1069'
-ht-degree: 9%
+source-wordcount: '1185'
+ht-degree: 8%
 ---
 # Note sulla versione di [!DNL Adobe Marketo Qualifier]
+
+## Prossima versione
+
+È necessario determinare la data di pubblicazione di questi aggiornamenti.
+
+* Revisione delle bozze sulla pagina riprogettata Revisione dei punti di contatto. Scopri quali potenziali clienti hanno superato tutti i controlli, sono stati segnalati per la revisione o non sono stati generati e confronta i punteggi tra cinque controlli di qualità. Utilizza un feedback specifico per correggere le bozze, saltare la revisione quando una bozza è adatta come scritta o riscrivere le bozze per i potenziali clienti selezionati. [Ulteriori informazioni](outbound-workflows.md#review-and-refine-generated-emails).
+* Le schede Panoramica in Flussi di lavoro in uscita e Prestazioni in uscita si aprono sui risultati e mostrano gli stessi numeri di Prospettive attive e Riunioni prenotate per lo stesso filtro e periodo di tempo. Deseleziona il filtro per visualizzare l’intera organizzazione. Ordina la tabella Campagne nelle prestazioni in uscita in base a qualsiasi colonna. [Ulteriori informazioni](performance.md#overview-tab).
 
 ## Versione di novembre 2026
 

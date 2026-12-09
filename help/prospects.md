@@ -26,7 +26,7 @@ level_v2:
 topic_v2:
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 2185b47c53a2382dc2e6baa8bf62bb3118c4410a
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
 source-wordcount: '1339'
 ht-degree: 0%
@@ -36,9 +36,9 @@ ht-degree: 0%
 
 Per visualizzare i lead e i contatti a cui puoi accedere, seleziona **[!UICONTROL Prospect]** nell&#39;area di navigazione a sinistra. Utilizza l’elenco per rivedere lo stato di ogni prospect e l’ultima attività.
 
-I campi di gestione delle relazioni con i clienti che si collegano a record come Proprietario, Creato da, Campaign o Account padre visualizzano il nome del record collegato.
+![Pagina di destinazione dei potenziali clienti con la scheda Lead, i filtri e la tabella dei potenziali clienti](assets/prospects-default.png){width="800" zoomable="yes"}
 
-![Tabella dei potenziali clienti con lo stato del lead e l&#39;ultima attività per la gestione dei potenziali clienti](./assets/prospects.png){width="800" zoomable="yes"}
+I campi di gestione delle relazioni con i clienti che si collegano a record come Proprietario, Creato da, Campaign o Account padre visualizzano il nome del record collegato.
 
 * **[!UICONTROL Lead]** Lead assegnati a te nel CRM connesso, inclusi i dettagli dal contatto collegato di ciascun lead, se disponibili.
 * **[!UICONTROL Contatti]** Contatti assegnati all&#39;utente nel CRM connesso, incluso l&#39;account associato. I dettagli di contatto includono anche il nome del proprietario. Questi dettagli sono disponibili per Salesforce e Microsoft Dynamics 365.
@@ -121,7 +121,7 @@ Rivedi e assegna la priorità ai potenziali clienti inviati da [!DNL Marketo Eng
 
 Per filtrare i potenziali clienti in base alle caratteristiche di marketing:
 
-1. Seleziona **[!UICONTROL Filtro]**.
+1. Filtro **[!UICONTROL Select]**.
 1. Aggiungi un filtro Marketing Highlights e imposta il tipo di attività, la campagna o altri attributi per concentrarti sul coinvolgimento che conta.
 
 Ogni prospect mostra la sua ultima attività [!DNL Marketo] insieme alla cronologia recente. L&#39;attività può mostrare come è arrivato un lead, ad esempio **[!UICONTROL Aggiunto da una campagna batch]**.

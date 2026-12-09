@@ -4,15 +4,19 @@ description: Scopri come utilizzare Smart audience (Beta) per creare elenchi di 
 feature: Agentic AI, Sales Insights, Account Journeys
 role: User
 badgeBeta: label="Beta" type="Informative"
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '1351'
+source-wordcount: '1374'
 ht-degree: 0%
 ---
 
 # Pubblico avanzato (Beta)
 
 Smart audience (Beta) consente di trovare gli account e le persone che lavoreranno successivamente in [!DNL Adobe Marketo Qualifier]. Descrivi il pubblico in un linguaggio semplice, perfeziona l’elenco degli account con dati CRM e segnali di crescita, trova lead rilevanti e aggiungi lead selezionati a un flusso di lavoro in uscita.
+
+Per aprire la pagina di destinazione, seleziona **[!UICONTROL Pubblico avanzato]** nell&#39;area di navigazione a sinistra.
+
+![Pagina di destinazione Pubblico avanzato con un pubblico di esempio e prompt di avvio](assets/smart-audience-default.png){width="800" zoomable="yes"}
 
 Utilizza la vista a elenco con la relativa griglia, i filtri e i pulsanti, oppure usa la chat per descrivere cosa desideri. Entrambi lavorano sullo stesso elenco: le modifiche in uno vengono visualizzate nell’altro. Se una modifica non viene visualizzata immediatamente, selezionare **[!UICONTROL Aggiorna]**.
 
