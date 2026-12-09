@@ -18,15 +18,17 @@ level_v2:
 topic_v2:
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: fcdc5d36cbb1500cf984e1439291aa8dbf17b72b
+source-git-commit: 9c0db01be086cb6f48022f8b689db8bf2fc1cb41
 workflow-type: tm+mt
-source-wordcount: '330'
+source-wordcount: '342'
 ht-degree: 0%
 ---
 
 # Posta in uscita
 
 Utilizza **[!UICONTROL Posta in uscita e-mail]** per rivedere le e-mail inviate dai flussi di lavoro in uscita ed eventuali risposte. Puoi confermare ciò che è stato inviato, leggere le risposte nel contesto e aprire il Flusso di lavoro in uscita che ha inviato un messaggio.
+
+Per aprire la cartella Posta in uscita, selezionare **[!UICONTROL Attività]** > **[!UICONTROL Posta in uscita e-mail]** nella barra di navigazione a sinistra.
 
 La pagina presenta due pannelli: un elenco di e-mail a sinistra e una visualizzazione di lettura a destra. Trascinare il divisore tra di essi per ridimensionare l&#39;elenco.
 

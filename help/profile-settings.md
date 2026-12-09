@@ -19,9 +19,9 @@ level_v2:
 topic_v2:
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: f8c7c9fa4c2f55360bf4521a3dc6b901af985ac0
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '451'
+source-wordcount: '459'
 ht-degree: 2%
 ---
 
@@ -29,13 +29,13 @@ ht-degree: 2%
 
 Nel menu di navigazione a sinistra, espandi **[!UICONTROL Configurazione]** e seleziona **[!UICONTROL Impostazioni profilo]**. Utilizza queste impostazioni per gestire i tuoi dati personali, la connessione e-mail, il calendario e la disponibilità della chat.
 
-![Impostazioni profilo](assets/profile-email-config.png)
+![Pagina di destinazione delle impostazioni del profilo con connessioni e-mail e impostazioni della firma](assets/profile-settings-default.png){width="800" zoomable="yes"}
 
 ## Impostazioni e-mail
 
 Nella scheda **[!UICONTROL Impostazioni e-mail]**, configura le connessioni e-mail.
 
-* **[!UICONTROL Connessioni e-mail]** - Selezionare Microsoft Outlook o Google e seguire la procedura di accesso. Vedere [Connetti Outlook](integrations.md#connect-outlook) per l&#39;accesso che si approva e il percorso di approvazione dell&#39;amministratore, se necessario.
+* **[!UICONTROL Connessioni e-mail]** - Select Microsoft Outlook o Google e seguire la procedura di accesso. Vedere [Connetti Outlook](integrations.md#connect-outlook) per l&#39;accesso che si approva e il percorso di approvazione dell&#39;amministratore, se necessario.
 * **[!UICONTROL Firma e-mail]** - Aggiungi o aggiorna la firma utilizzata nelle e-mail generate.
 
 ### Contesto di bozza e-mail
@@ -62,7 +62,7 @@ La connessione di un calendario consente di impostare la pagina di prenotazione 
 
 Nella scheda **[!UICONTROL Configurazione calendario]**, connetti il calendario e configura le preferenze per le riunioni.
 
-* **[!UICONTROL Connessione calendario]**—Selezionare **[!UICONTROL Connetti a Outlook]** o **[!UICONTROL Connetti a Google]** e seguire la procedura di accesso.
+* **[!UICONTROL Connessione calendario]**—Select **[!UICONTROL Connetti a Outlook]** o **[!UICONTROL Connetti a Google]** e segui la procedura di accesso.
 * **[!UICONTROL E-mail di conferma riunione]**—Definisci l&#39;oggetto e il corpo dell&#39;e-mail di conferma che un potenziale cliente riceve dopo la prenotazione di una riunione. Per aggiungere un collegamento Team alla riunione, selezionare **[!UICONTROL Includi collegamento riunione Microsoft Teams]**.
 * **[!UICONTROL Preferenze]** - Imposta la durata predefinita della riunione e il buffer tra le riunioni.
 

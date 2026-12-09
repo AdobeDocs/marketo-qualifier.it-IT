@@ -21,15 +21,19 @@ topic_v2:
     internal-label: Artificial intelligence
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: 2185b47c53a2382dc2e6baa8bf62bb3118c4410a
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '3496'
+source-wordcount: '4244'
 ht-degree: 0%
 ---
 
 # Flussi di lavoro in uscita
 
 Un flusso di lavoro in uscita è una cadenza di estensione guidata da un obiettivo. Puoi definire l’obiettivo e i criteri di targeting. L’intelligenza artificiale propone quindi una cadenza multi-touch e scrive contenuti e-mail personalizzati per ogni potenziale cliente. Prima di attivare la cadenza, rivedi e approva ogni e-mail.
+
+Per sfogliare i flussi di lavoro, seleziona **[!UICONTROL Flussi di lavoro in uscita]** nell&#39;area di navigazione a sinistra.
+
+![Pagina di destinazione dei flussi di lavoro in uscita con la scheda Sfoglia e la tabella dei flussi di lavoro](assets/outbound-workflows-default.png){width="800" zoomable="yes"}
 
 Un flusso di lavoro in uscita collega quattro elementi:
 
@@ -50,7 +54,8 @@ L’intelligenza artificiale utilizza l’obiettivo di suggerire filtri di targe
 | **Prompt punto di contatto** | Le istruzioni che l’IA segue durante la generazione di una riga dell’oggetto e del corpo dell’e-mail per un potenziale cliente, tra cui tono, lunghezza, focus e call to action. |
 | **Cadenza** | La sequenza completa dei punti di contatto: quanti, in quale ordine e in quali giorni. |
 | **Filtro di targeting** | Condizione che limita il flusso di lavoro in uscita a un sottoinsieme di potenziali clienti. |
-| **Bozza** | Un’e-mail generata pronta per la revisione ma non ancora approvata. |
+| **Bozza** | Un’e-mail generata non ancora approvata. Ogni bozza mostra se ha superato tutti i controlli di qualità o se necessita di modifiche. |
+| **Controlli di qualità** | Prima dell’approvazione, controlla che le bozze generate siano valutate rispetto a istruzioni, qualità di scrittura e formattazione. |
 | **Motivazione** | Spiegazione dell’intelligenza artificiale di come ha scritto una determinata e-mail, inclusi i segnali e le origini dati utilizzati. |
 | **Iscrizione** | Approvazione delle bozze di un potenziale cliente, che attiva la cadenza e mette in coda le e-mail da inviare durante la finestra di invio del flusso di lavoro in uscita. |
 
@@ -158,15 +163,15 @@ La sezione **[!UICONTROL Impostazioni]** controlla il funzionamento del flusso d
 
 ![Pannello impostazioni](assets/create-workflow-settings.png){width="800" zoomable="yes"}
 
-1. Rivedi il nome del flusso di lavoro in uscita **&#x200B;**&#x200B;e modificalo se necessario.
+1. Rivedi il nome del flusso di lavoro in uscita **** e modificalo se necessario.
 1. In **[!UICONTROL Numero massimo di potenziali clienti per flusso di lavoro in uscita]**, confermare il numero massimo di potenziali clienti che il flusso di lavoro in uscita può gestire contemporaneamente.
 1. Imposta la **[!UICONTROL finestra di invio]** per le ore in cui le e-mail in uscita possono essere inviate.
-1. Seleziona i giorni della settimana in cui le e-mail possono essere inviate. Per evitare gli invii di fine settimana, seleziona solo i giorni della settimana invece di utilizzare un&#39;impostazione **[!UICONTROL Ignora fine settimana]** separata.
+1. Select i giorni della settimana in cui le e-mail possono essere inviate. Per evitare gli invii di fine settimana, seleziona solo i giorni della settimana invece di utilizzare un&#39;impostazione **[!UICONTROL Ignora fine settimana]** separata.
 1. Scegli se inviare durante le ore più attive di ogni prospect.
 1. Per interrompere automaticamente i punti di contatto di follow-up quando un prospect registra una riunione, attivare **[!UICONTROL Pausa prenotazione riunione]**.
 1. Scegli se utilizzare il fuso orario di ogni prospect o il flusso di lavoro in uscita **[!UICONTROL fuso orario]** per la tempistica di invio. Se utilizzi il fuso orario del flusso di lavoro in uscita, verifica che corrisponda al pubblico.
 1. In **[!UICONTROL Autorizzazioni]**, mantieni **[!UICONTROL Privato]** (impostazione predefinita) o seleziona **[!UICONTROL Condiviso con tutti]**. Per ulteriori dettagli, vedere [Condividere un flusso di lavoro in uscita](#share-an-outbound-workflow).
-1. Seleziona **[!UICONTROL Salva e aggiungi prospect]** per aprire la visualizzazione di selezione del prospect.
+1. Select **[!UICONTROL Salva e aggiungi prospect]** per aprire la visualizzazione di selezione dei prospect.
 
 Per ripristinare i valori predefiniti della finestra di invio, del fuso orario, dei giorni, delle regole di completamento e fuori sede, della visibilità e della cadenza dei suggerimenti, attivare **[!UICONTROL Ripristina impostazioni predefinite]**. Il nome del flusso di lavoro in uscita viene lasciato invariato.
 
@@ -183,7 +188,7 @@ Puoi anche aggiungere lead a un flusso di lavoro in uscita esistente da un [elen
    Le righe in genere includono il nome del potenziale cliente, l’account, l’e-mail, la qualifica professionale, lo stato del coinvolgimento e lo stato del potenziale cliente.
 
 1. Regolare i filtri qui se è necessario espandere o restringere l’elenco.
-1. Seleziona i potenziali clienti utilizzando le caselle di controllo.
+1. Select potenziali clienti utilizzando le caselle di controllo.
 
    Utilizza la casella di controllo seleziona tutto per selezionare i potenziali clienti in blocco. Per selezionare un intervallo, selezionare un prospect, quindi tenere premuto Maiusc e selezionarne un altro per includere i prospect idonei tra loro nell&#39;ordine di elenco corrente.
 
@@ -191,7 +196,9 @@ Puoi anche aggiungere lead a un flusso di lavoro in uscita esistente da un [elen
 
 1. Per avviare la generazione di e-mail per ogni potenziale cliente, seleziona **[!UICONTROL Avanti: controlla i punti di contatto]**.
 
-IA genera un’e-mail personalizzata per ogni potenziale cliente e punto di contatto e-mail selezionati. I punti di contatto Phone e LinkedInMail rimangono passaggi pianificati. Per continuare a lavorare durante la generazione, selezionare **[!UICONTROL Notifica quando pronto]**.
+IA genera un’e-mail personalizzata per ogni potenziale cliente e punto di contatto e-mail selezionati. I punti di contatto Phone e LinkedInMail rimangono passaggi pianificati.
+
+La pagina **[!UICONTROL Rivedi punti di contatto]** mostra lo stato di avanzamento durante la scrittura, il controllo e il punteggio delle bozze. Il riepilogo **[!UICONTROL Generation]** mostra il numero di bozze dei potenziali clienti pronte mentre il resto è ancora in fase di scrittura. Il grafico viene compilato al termine dei controlli e la pagina viene aggiornata automaticamente senza aggiornamento. Per continuare a lavorare durante la generazione, selezionare **[!UICONTROL Notifica quando pronto]**.
 
 Per ogni potenziale cliente, l’intelligenza artificiale combina il prompt del punto di contatto con i dati di persone e account, la cronologia del coinvolgimento e le notizie recenti per produrre un oggetto e un corpo.
 
@@ -201,23 +208,63 @@ Le e-mail possono anche essere generate nel linguaggio del potenziale cliente, c
 
 ## Rivedere e perfezionare le e-mail generate
 
-Al termine della generazione, nella vista dei dettagli Flusso di lavoro in uscita viene richiesto di esaminare le bozze. [!DNL Marketo Qualifier] non invia l&#39;e-mail finché non la approvi.
+La pagina **[!UICONTROL Rivedi punti di contatto]** ti aiuta a trovare le bozze che richiedono attenzione prima di approvare l&#39;estensione. [!DNL Marketo Qualifier] controlla le bozze generate e riscrive automaticamente una bozza che non rispetta un controllo di qualità, quindi la controlla di nuovo. Se manca ancora un segno di spunta, il prospect viene contrassegnato per la revisione. I potenziali clienti segnalati non possono essere approvati e le loro e-mail non vengono inviate finché non correggi le bozze o non [salta la revisione](#skip-review-for-a-flagged-prospect).
 
-Prima che una bozza venga visualizzata per la revisione, [!DNL Marketo Qualifier] la verifica in base alle linee guida per la qualità. Se non è sufficiente, la bozza viene riscritta utilizzando un feedback specifico e selezionata nuovamente. Le stesse linee guida informano la prima bozza, quindi la maggior parte delle e-mail le incontra al primo passaggio. I controlli garantiscono che:
+1. Per aprire **[!UICONTROL Rivedi punti di contatto]** dalla visualizzazione dei dettagli del flusso di lavoro in uscita, seleziona **[!UICONTROL Rivedi bozze]** nel banner.
+1. Rivedi il riepilogo **[!UICONTROL Generation]**. Mostra la percentuale e il numero di potenziali clienti le cui bozze hanno superato ogni controllo, con i potenziali clienti raggruppati per preparazione.
 
-* Il corpo dell’e-mail contiene solo il messaggio per il potenziale cliente, senza note interne, ragionamento o riferimenti all’origine.
-* Una convocazione di riunione viene visualizzata solo quando il calendario è connesso in [Impostazioni profilo](profile-settings.md#calendar-configuration) e il prompt dei punti di contatto richiede una convocazione di riunione.
-* Gli elenchi puntati vengono formattati correttamente.
-* L’e-mail evita pattern che suonano l’intelligenza artificiale, tra cui trattini, elenchi di tre, frasi &quot;non solo X, ma Y&quot; e cliché.
+   ![Riepilogo della generazione con gruppi di preparazione alla bozza e punteggi in cinque controlli di qualità](assets/review-touchpoints-quality-checks.png){width="800" zoomable="yes"}
 
-Puoi comunque rivedere, modificare e approvare ogni e-mail prima che venga inviata. Il ragionamento, le modifiche dirette e **[!UICONTROL Genera con IA]** funzionano come prima.
+1. Per mettere a fuoco l&#39;elenco dei prospect, selezionare un gruppo:
 
-1. Nella visualizzazione dei dettagli del flusso di lavoro in uscita, selezionare **[!UICONTROL Rivedi bozze]** nel banner.
-1. Il passaggio **[!UICONTROL Rivedi punti di contatto]** ha due schede:
-   * **[!UICONTROL Pronto per la revisione]**: messaggi di posta elettronica che hanno completato la generazione.
-   * **[!UICONTROL Generazione in corso]** - Messaggi di posta elettronica ancora in fase di scrittura.
-1. Per caricare i punti di contatto di un prospect a destra, seleziona il nome del prospect nell’elenco a sinistra.
-1. Per espandere un punto di contatto e leggere l&#39;oggetto e il corpo completi, utilizzare la freccia (**>**).
+   * **[!UICONTROL Tutti i controlli sono stati superati]**: ogni bozza ha superato ogni controllo di qualità.
+   * **[!UICONTROL Contrassegnato per revisione]**: almeno una bozza ha un controllo da rivedere e correggere prima dell&#39;invio.
+   * **[!UICONTROL Non generato]**: impossibile scrivere le bozze. Per capire il motivo, seleziona il prospect.
+
+1. Per caricare i punti di contatto di un potenziale cliente a destra, selezionane il nome nell’elenco a sinistra. Per tornare all&#39;elenco completo, selezionare **[!UICONTROL Visualizza tutti i potenziali]**.
+1. Per leggere l’oggetto e il corpo completi di un punto di contatto, espandilo.
+
+### Verifica controlli di qualità
+
+Il grafico **[!UICONTROL Controlli qualità]** classifica le bozze da 0 a 100 su cinque controlli:
+
+* **[!UICONTROL Corrispondenza istruzioni flusso di lavoro]**: la bozza segue correttamente le istruzioni del punto di contatto, con dichiarazioni fattuali supportate dalle informazioni disponibili.
+* **[!UICONTROL Corrispondenza istruzioni personalizzate]**: la bozza segue le istruzioni personalizzate per il tono, il testo e lo stile di scrittura.
+* **[!UICONTROL Disponibilità per la copia]**: indica se l&#39;oggetto e il corpo contengono una copia completata per il destinatario, con personalizzazione risolta e materiale interno mantenuto.
+* **[!UICONTROL Stile di scrittura naturale]**: indica se la bozza evita il linguaggio in scatola e il fraseggio.
+* **[!UICONTROL Correttezza della formattazione]**: indica se la bozza evita trattini e elenchi interrotti non richiesti e include collegamenti alle riunioni correttamente posizionati e formattati quando necessario.
+
+Per trovare dove devono funzionare le bozze, confronta **[!UICONTROL Tutti i prospect]**, **[!UICONTROL Tutti gli assegni sono stati superati]** e **[!UICONTROL Contrassegnati per la revisione]**. Per visualizzare la misura di un controllo e il punteggio assegnato a ogni gruppo, selezionare il controllo.
+
+Ogni punto di contatto mostra **[!UICONTROL Tutti i controlli superati]** o **[!UICONTROL Modifiche necessarie]**. Per un prospect contrassegnato, un banner identifica il numero di controlli da rivedere e collega ai passaggi interessati.
+
+1. Per aprire il punto di contatto interessato, seleziona il relativo collegamento di passaggio nel banner.
+1. Espandi il punto di contatto contrassegnato **[!UICONTROL Modifiche necessarie]**.
+1. In **[!UICONTROL Motivazione]**, controlla il **[!UICONTROL preventivo dalla bozza]**, il **[!UICONTROL problema]** e la **[!UICONTROL correzione suggerita]**.
+1. Modificare o riscrivere la bozza, quindi esaminare il risultato prima di approvarlo.
+
+### Ignora la revisione per un prospect segnalato
+
+Ignora la revisione solo dopo aver letto le bozze contrassegnate e aver deciso che sono idonee da inviare come scritte. Se si ignora la revisione, vengono ignorati i controlli contrassegnati e il prospect viene contrassegnato come **[!UICONTROL Approvato e pronto per l&#39;invio]**.
+
+1. Select il prospect contrassegnato e leggi i punti di contatto interessati.
+1. Select **[!UICONTROL Ignora revisione]** nel banner.
+1. Rivedi la conferma e conferma di voler saltare la revisione.
+
+L&#39;azione è registrata nell&#39;**[!UICONTROL attività]** del prospect. Per invertirlo, seleziona **[!UICONTROL Annulla]** nel messaggio di conferma.
+
+### Riscrivi bozze per i prospect selezionati
+
+Per modificare le bozze per diversi potenziali clienti senza riavviare il flusso di lavoro in uscita, utilizzare **[!UICONTROL Riscrivi]**.
+
+1. In **[!UICONTROL Rivedi punti di contatto]**, seleziona i potenziali clienti utilizzando le relative caselle di controllo.
+1. Select **[!UICONTROL Riscrivi]**.
+1. Per i potenziali clienti con bozze esistenti, scegli tutti i punti di contatto o punti di contatto specifici. Se necessario, aggiungere istruzioni personalizzate, ad esempio `Focus on the prospect's recent funding round`.
+1. Conferma la riscrittura, quindi controlla le nuove bozze e i risultati del controllo di qualità.
+
+Per i potenziali clienti in **[!UICONTROL Non generato]**, la funzione di riscrittura genera le bozze per tutti i punti di contatto utilizzando le istruzioni per i punti di contatto del flusso di lavoro in uscita. È possibile selezionare questi potenziali clienti insieme ai potenziali clienti che dispongono già di bozze. La selezione dei punti di contatto e le istruzioni personalizzate si applicano alle bozze esistenti; gli altri potenziali clienti ricevono le bozze per tutti i punti di contatto.
+
+Per riscrivere una singola e-mail nell&#39;editor, utilizza invece **[!UICONTROL Genera con IA]**.
 
 ### Leggere il ragionamento dell’intelligenza artificiale
 
@@ -252,6 +299,8 @@ Per modifiche strutturali o di enfasi, utilizza **[!UICONTROL Genera con IA]**. 
 
 L’approvazione attiva la cadenza per un potenziale cliente. Il sistema non invia e-mail a un potenziale cliente finché non li approvi e non li registri.
 
+Per un prospect contrassegnato, correggere le bozze prima dell&#39;approvazione oppure utilizzare [Ignora revisione](#skip-review-for-a-flagged-prospect) per ignorare i controlli contrassegnati. La revisione ignorata contrassegna il prospect **[!UICONTROL Approvato e pronto per l&#39;invio]**.
+
 1. In **[!UICONTROL Rivedi punti di contatto]**, seleziona i potenziali clienti di cui hai rivisto le e-mail e che sei pronto a inviare.
 
    Utilizza le singole caselle di controllo o la casella di controllo select-all. Controlla il conteggio selezionato, deseleziona i potenziali clienti che non sei pronto ad approvare, oppure cancella la selezione e riavvia.
@@ -260,7 +309,7 @@ L’approvazione attiva la cadenza per un potenziale cliente. Il sistema non inv
 
 La selezione dei potenziali clienti non ne approva le e-mail o invia la portata. I requisiti di approvazione e idoneità si applicano alle selezioni in blocco come fanno per i singoli potenziali clienti.
 
-Le e-mail approvate vengono inviate in base ai giorni selezionati, alla finestra di invio, all’opzione ore attive e all’impostazione del fuso orario del flusso di lavoro in uscita. Un punto di contatto con ritardo pari a zero invia immediatamente; ogni altro punto di contatto segue il ritardo configurato. I potenziali clienti non approvati rimangono in **[!UICONTROL Pronti per la revisione]**.
+Le e-mail approvate vengono inviate in base ai giorni selezionati, alla finestra di invio, all’opzione ore attive e all’impostazione del fuso orario del flusso di lavoro in uscita. Un punto di contatto con ritardo pari a zero invia immediatamente; ogni altro punto di contatto segue il ritardo configurato. I potenziali clienti in attesa di approvazione rimangono disponibili in **[!UICONTROL Punti di contatto per la revisione]**, raggruppati in **[!UICONTROL Tutti gli assegni sono stati superati]** o **[!UICONTROL Contrassegnati per la revisione]**. I potenziali clienti senza bozze vengono visualizzati in **[!UICONTROL Non generato]**.
 
 ## Condividere un flusso di lavoro in uscita
 
@@ -277,6 +326,7 @@ Quando iscrivi i potenziali clienti in un flusso di lavoro in uscita condiviso, 
 Utilizza questi filtri per mantenere attivi i flussi di lavoro in uscita condivisi e i risultati:
 
 * Su **[!UICONTROL Prospect coinvolti]** e **[!UICONTROL Prestazioni]**, utilizza **[!UICONTROL Iscritto da]** per filtrare i prospect in base all&#39;utente che li ha iscritti. Il filtro utilizza come valori predefiniti i potenziali clienti che hai iscritto.
+* Nella scheda **[!UICONTROL Panoramica]** della pagina Flussi di lavoro in uscita, utilizza **[!UICONTROL Registrato da]** per filtrare i risultati. Consulta [Panoramica sui flussi di lavoro in uscita](#review-the-outbound-workflows-overview).
 * Nella scheda **[!UICONTROL Sfoglia]**, utilizza il filtro di condivisione per selezionare **[!UICONTROL Condiviso da me]**, **[!UICONTROL Condiviso con me]**, **[!UICONTROL Privato]** o **[!UICONTROL Tutto]**.
 
 ## Rivedere e inviare le risposte alle bozze AI
@@ -323,6 +373,29 @@ Per modificare i punti di contatto di un flusso di lavoro in uscita in esecuzion
 
 Nella pagina **[!UICONTROL Flussi di lavoro in uscita]**, la scheda **[!UICONTROL Sfoglia]** elenca tutti i flussi di lavoro in uscita disponibili. Ogni scheda mostra l’obiettivo, i punti di contatto configurati e le metriche delle prestazioni. Utilizzare questa visualizzazione per monitorare i flussi di lavoro in uscita, esaminare le bozze, aggiungere potenziali clienti o duplicare un flusso di lavoro.
 
+### Rivedi la panoramica dei flussi di lavoro in uscita
+
+Per visualizzare i risultati nei flussi di lavoro in uscita, selezionare la scheda **[!UICONTROL Panoramica]** nella pagina **[!UICONTROL Flussi di lavoro in uscita]**.
+
+![Panoramica dei flussi di lavoro in uscita con il filtro Iscritto per cancellato per mostrare i risultati a livello di organizzazione](assets/outbound-workflows-overview.png){width="800" zoomable="yes"}
+
+Il filtro **[!UICONTROL Registrato da]** viene impostato automaticamente per ogni utente, inclusi gli amministratori. Per visualizzare i risultati per l’intera organizzazione, cancella il filtro. Utilizza **[!UICONTROL Periodo di tempo]** per scegliere l&#39;intervallo di reporting.
+
+La panoramica include le sezioni seguenti:
+
+* **[!UICONTROL Potenziali attivi]**
+* **[!UICONTROL E-mail inviate]**
+* **[!UICONTROL Apertura e-mail]**
+* **[!UICONTROL Clic e-mail]**
+* **[!UICONTROL Risposte e-mail]**
+* **[!UICONTROL Riunioni prenotate]**
+
+Il grafico **[!UICONTROL Attività nel tempo]** mostra il coinvolgimento e le riunioni e-mail prenotate nel periodo selezionato. **[!UICONTROL Il coinvolgimento del potenziale cliente]** mostra i potenziali clienti coinvolti, attivi e completati.
+
+I conteggi dei riquadri, del grafico e dei potenziali clienti coinvolti e attivi seguono il filtro **[!UICONTROL Iscritto da]** e il periodo di tempo selezionato. **[!UICONTROL Prospect completati]** è un conteggio di tutti i tempi e non segue questi controlli.
+
+Per lo stesso filtro e lo stesso periodo di tempo, **[!UICONTROL Active Outlook]** e **[!UICONTROL Meeting prenotati]** corrispondono alla scheda **[!UICONTROL Overview]** in [Outbound performance](performance.md#overview-tab). Riunioni prenotate le prenotazioni effettuate durante il periodo selezionato, anziché i potenziali clienti il cui stato corrente è Riunione prenotata.
+
 ## Posta in uscita e-mail
 
 Nella [Posta in uscita](email-outbox.md) sono elencate le e-mail automatizzate inviate per tuo conto ed eventuali risposte.
@@ -346,10 +419,11 @@ Le riunioni prenotate vengono registrate anche sulla persona corrispondente in M
 ## Best practice per i flussi di lavoro in uscita
 
 * **Definisci un obiettivo specifico.** Il targeting, la cadenza e le e-mail derivano tutti dall’obiettivo. Indicare il risultato che si desidera ottenere con il flusso di lavoro in uscita.
-* **Finalizza i prompt dei punti di contatto prima della generazione per singolo prospect.** Dopo la generazione in blocco, le modifiche vengono in genere apportate un prospect alla volta.
-* **Usa il ragionamento come controllo qualità.** Se viene enfatizzato il segnale sbagliato o se manca un segnale rilevante, modifica l’e-mail o rivedi il prompt del punto di contatto e rigenera la cadenza.
+* **Finalizza i prompt dei punti di contatto prima della generazione per singolo prospect.** Rivedi le istruzioni condivise prima di generare le bozze. Per perfezionare le bozze esistenti per diversi potenziali clienti, utilizzare **[!UICONTROL Riscrivi]**.
+* **Usa il ragionamento come controllo qualità.** Se viene enfatizzato il segnale sbagliato o se manca un segnale rilevante, modifica l’e-mail o riscrivi le bozze selezionate con istruzioni più chiare.
 * **Corrispondenza tra lo strumento di modifica e la modifica.** Utilizza modifiche dirette per la formulazione e il tono. Utilizza **[!UICONTROL Genera con IA]** per la ristrutturazione o la ridefinizione dei frame.
 * **Approva solo ciò che hai rivisto.** Espandi i punti di contatto, leggi il contenuto e perfeziona eventualmente prima dell’iscrizione.
+* **Inizia con le bozze contrassegnate.** Select **[!UICONTROL Contrassegnato per la revisione]** e utilizzo di ogni **[!UICONTROL correzione suggerita]** per risolvere i problemi. Ignora la revisione solo dopo aver letto le bozze e aver deciso che sono idonee da inviare come scritte.
 
 >[!MORELIKETHIS]
 >

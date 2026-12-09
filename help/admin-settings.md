@@ -26,15 +26,19 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 2185b47c53a2382dc2e6baa8bf62bb3118c4410a
+source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
 workflow-type: tm+mt
-source-wordcount: '1540'
+source-wordcount: '1565'
 ht-degree: 0%
 ---
 
 # Impostazioni di amministrazione
 
 Utilizza **[!UICONTROL Impostazioni amministratore]** per configurare le integrazioni CRM, gestire il Knowledge Center e configurare la rinuncia e-mail.
+
+Per aprire la pagina di amministrazione, selezionare **[!UICONTROL Amministrazione]** > **[!UICONTROL Impostazioni amministratore]** nel menu di navigazione a sinistra.
+
+![Pagina di destinazione Impostazioni amministratore che mostra il CRM di Salesforce connesso e la mappatura dei campi](assets/admin-settings-default.png){width="800" zoomable="yes"}
 
 [!DNL Adobe Marketo Qualifier] Si connette a Salesforce o Microsoft Dynamics 365. La connessione offre a Account Qualification Agent (AQA) una visualizzazione coerente di lead, account, contatti, attività e proprietari. Marketo Qualifier può anche scrivere le attività di outreach e lo stato di rinuncia al CRM e sincronizzare le attività di outreach con Marketo.
 
@@ -77,9 +81,9 @@ Marketo Qualifier legge gli utenti, i contatti, le mappature dei proprietari, i 
 
 Dopo aver connesso il CRM, selezionare **[!UICONTROL Gestisci]** per la connessione e aprire **[!UICONTROL Mappatura in entrata]**. La mappatura in entrata controlla quali campi di gestione delle relazioni con i clienti vengono estratti da Marketo Qualifier nell’applicazione.
 
-1. Selezionare **[!UICONTROL Aggiungi sezione]**.
+1. **[!UICONTROL Aggiungi sezione]** di Select.
 1. Immettere un nome e una descrizione per la sezione.
-1. Selezionare un tipo di entità. Il sistema seleziona **[!UICONTROL Potenziali]** per impostazione predefinita. Sono inoltre disponibili **[!UICONTROL Contatti]**, **[!UICONTROL Account]** e **[!UICONTROL Opportunità]**.
+1. Select un tipo di entità. Il sistema seleziona **[!UICONTROL Potenziali]** per impostazione predefinita. Sono inoltre disponibili **[!UICONTROL Contatti]**, **[!UICONTROL Account]** e **[!UICONTROL Opportunità]**.
 1. Per importare i campi CRM, selezionali.
 
    Ogni riga di campo visualizza il relativo **[!UICONTROL Nome visualizzato]**, **[!UICONTROL Nome campo]** e **[!UICONTROL Tipo di dati]**.
@@ -136,7 +140,7 @@ Vengono scritti solo valori compatibili con CRM, un campo non riuscito non blocc
 Per impostare le regole di sincronizzazione CRM:
 
 1. Nel menu di navigazione a sinistra, espandi **[!UICONTROL Amministrazione]** e seleziona **[!UICONTROL Impostazioni amministratore]** > **[!UICONTROL Connessioni CRM]**.
-1. Seleziona **[!UICONTROL Gestisci]** per il CRM connesso, quindi seleziona **[!UICONTROL Regole di sincronizzazione]**.
+1. Select **[!UICONTROL Gestione]** per il CRM connesso, quindi selezionare **[!UICONTROL Regole di sincronizzazione]**.
 1. Scegli l’entità CRM di destinazione e i campi, mappali ai momenti del flusso di lavoro riportati sopra e attiva l’opzione.
 
 Con le regole di sincronizzazione CRM configurate, i team di vendita visualizzano lo stato accurato e aggiornato di lead, contatti, account e opportunità, riducendo il ritardo dei dati e il lavoro manuale.
@@ -150,7 +154,7 @@ Il **[!UICONTROL Centro conoscenze]** consente al Account Qualification Agent (A
 1. Nel menu di navigazione a sinistra, espandi **[!UICONTROL Amministrazione]**, seleziona **[!UICONTROL Impostazioni amministratore]** e seleziona **[!UICONTROL Centro conoscenze]**.
 1. Imposta **[!UICONTROL Nome società]** e **[!UICONTROL URL società]** utilizzati da Marketo Qualifier per eseguire ricerche nella società e bozze di e-mail.
 1. Carica giochi di vendita, profili cliente ideali (ICP), guide di posizionamento e altro materiale promozionale in formato PDF, PPTX o DOCX.
-1. Seleziona **[!UICONTROL Genera playbook]**.
+1. **[!UICONTROL Genera playbook]** Select.
 
 La pagina mostra lo stato dell’ultimo playbook creato e fornisce l’azione successiva dopo il caricamento del contenuto. Per recuperare lo stato più recente dopo una compilazione, selezionare **[!UICONTROL Aggiorna]**.
 
