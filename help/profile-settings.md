@@ -19,9 +19,9 @@ level_v2:
 topic_v2:
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
+source-git-commit: 92d32a16dfd0db17d152b5c50deea23c08e0c55f
 workflow-type: tm+mt
-source-wordcount: '459'
+source-wordcount: '475'
 ht-degree: 2%
 ---
 
@@ -35,16 +35,16 @@ Nel menu di navigazione a sinistra, espandi **[!UICONTROL Configurazione]** e se
 
 Nella scheda **[!UICONTROL Impostazioni e-mail]**, configura le connessioni e-mail.
 
-* **[!UICONTROL Connessioni e-mail]** - Select Microsoft Outlook o Google e seguire la procedura di accesso. Vedere [Connetti Outlook](integrations.md#connect-outlook) per l&#39;accesso che si approva e il percorso di approvazione dell&#39;amministratore, se necessario.
+* **[!UICONTROL Connessioni e-mail]** - Selezionare Microsoft Outlook o Google e seguire la procedura di accesso. Vedere [Connetti Outlook](integrations.md#connect-outlook) per l&#39;accesso che si approva e il percorso di approvazione dell&#39;amministratore, se necessario.
 * **[!UICONTROL Firma e-mail]** - Aggiungi o aggiorna la firma utilizzata nelle e-mail generate.
 
 ### Contesto di bozza e-mail
 
 ![Contesto e-mail](assets/profile-email-instructions.png)
 
-Utilizza **[!UICONTROL Contesto di bozza e-mail]** per impostare il tono, la struttura e lo stile dell&#39;e-mail in modo che le e-mail siano coerenti.
+Per impostare in modo coerente il tono, la struttura e lo stile dell&#39;e-mail, apri la scheda **[!UICONTROL Istruzioni e-mail]** nelle impostazioni del profilo. È inoltre possibile raggiungere le impostazioni del profilo selezionando **[!UICONTROL Personalizza stile di scrittura]** al di sopra della sequenza del punto di contatto di un flusso di lavoro in uscita.
 
-Scrivere il contesto in formato normale nell&#39;area **[!UICONTROL Contesto di bozza delle e-mail]**.
+Scrivi il contesto in formato normale nell&#39;area **[!UICONTROL Istruzioni e-mail]**.
 Utilizzala per definire:
 
 * Tono e voce

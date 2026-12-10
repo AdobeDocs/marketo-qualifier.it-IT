@@ -1,6 +1,6 @@
 ---
 title: Creare e gestire flussi di lavoro in uscita
-description: Scopri come creare, condividere, rivedere e gestire flussi di lavoro in uscita generati dall’intelligenza artificiale in [!DNL Adobe Marketo Qualifier] per eseguire cadenze di estensione basate su obiettivi.
+description: Scopri come creare flussi di lavoro in uscita, scrivere e visualizzare in anteprima e-mail di punti di contatto personalizzate e rivedere l’estensione in [!DNL Adobe Marketo Qualifier].
 feature: Agentic AI, Sales Insights, Account Journeys
 role: User
 TQID: 'https://experienceleague.adobe.com/n3FbuiM2zF9QSqaKx1bhBSdbsf-w7vEsEGjCQTBo3g4'
@@ -21,15 +21,15 @@ topic_v2:
     internal-label: Artificial intelligence
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: d869dc2cd17714a4ce23c39c625cb70dbbe00036
+source-git-commit: 92d32a16dfd0db17d152b5c50deea23c08e0c55f
 workflow-type: tm+mt
-source-wordcount: '4244'
+source-wordcount: '5279'
 ht-degree: 0%
 ---
 
 # Flussi di lavoro in uscita
 
-Un flusso di lavoro in uscita è una cadenza di estensione guidata da un obiettivo. Puoi definire l’obiettivo e i criteri di targeting. L’intelligenza artificiale propone quindi una cadenza multi-touch e scrive contenuti e-mail personalizzati per ogni potenziale cliente. Prima di attivare la cadenza, rivedi e approva ogni e-mail.
+Un flusso di lavoro in uscita è una cadenza di estensione guidata da un obiettivo. Puoi definire l’obiettivo e i criteri di targeting. L&#39;intelligenza artificiale propone quindi una cadenza multitouch. Scrivi tu stesso il contenuto dell’e-mail, utilizza sezioni scritte con IA o combina entrambe. Prima di attivare la cadenza, rivedi e approva ogni e-mail.
 
 Per sfogliare i flussi di lavoro, seleziona **[!UICONTROL Flussi di lavoro in uscita]** nell&#39;area di navigazione a sinistra.
 
@@ -40,7 +40,7 @@ Un flusso di lavoro in uscita collega quattro elementi:
 * **Obiettivo**: il risultato desiderato dall&#39;estensione, ad esempio la prenotazione di una chiamata di individuazione o l&#39;aumento della registrazione dell&#39;evento.
 * **Filtri di targeting**—Condizioni che determinano quali potenziali clienti sono idonei.
 * **Cadenza punto di contatto**: sequenza ordinata di passaggi di e-mail, telefonata e LinkedIn InMail.
-* **Contenuto e-mail personalizzato**: contenuto generato da IA in base al profilo del potenziale cliente, al contesto dell&#39;account, alla cronologia del coinvolgimento e alle notizie recenti.
+* **Contenuto e-mail personalizzato**: è stata corretta la copia, i token di personalizzazione, le domande sui dati e le sezioni scritte da IA che vengono risolte per ogni potenziale cliente.
 
 L’intelligenza artificiale utilizza l’obiettivo di suggerire filtri di targeting, progettare la cadenza, redigere i prompt dei punti di contatto e personalizzare ogni e-mail generata.
 
@@ -51,7 +51,11 @@ L’intelligenza artificiale utilizza l’obiettivo di suggerire filtri di targe
 | **Flusso di lavoro in uscita** | Un’attività in uscita riutilizzabile definita da un obiettivo, da filtri di targeting, cadenza e impostazioni. |
 | **Obiettivo** | Cosa dovrebbe fare la sensibilizzazione. |
 | **Punto di contatto** | Un passaggio nella cadenza (e-mail, chiamata telefonica o LinkedInMail), pianificato in relazione all’iscrizione. |
-| **Prompt punto di contatto** | Le istruzioni che l’IA segue durante la generazione di una riga dell’oggetto e del corpo dell’e-mail per un potenziale cliente, tra cui tono, lunghezza, focus e call to action. |
+| **Contenuto punto di contatto** | L’oggetto e il corpo configurati per un passaggio e-mail, inclusi testo fisso, token di personalizzazione, domande sui dati e istruzioni AI. |
+| **Token Personalization** | Segnaposto per un campo CRM o Marketo, con testo predefinito facoltativo se il prospect non ha alcun valore. |
+| **Domanda dati** | Una domanda la cui risposta viene recuperata dai dati Marketo del potenziale cliente e inserita nell’e-mail. |
+| **Istruzione AI** | Le istruzioni per una sezione specifica che AI scrive per ogni prospect, mentre il testo esterno all’istruzione rimane come scritto. |
+| **Anteprima** | Un esempio di e-mail generato per un prospect selezionato in modo da poter controllare il punto di contatto prima di aggiungere i potenziali clienti. La visualizzazione in anteprima non invia un’e-mail o registra il potenziale cliente. |
 | **Cadenza** | La sequenza completa dei punti di contatto: quanti, in quale ordine e in quali giorni. |
 | **Filtro di targeting** | Condizione che limita il flusso di lavoro in uscita a un sottoinsieme di potenziali clienti. |
 | **Bozza** | Un’e-mail generata non ancora approvata. Ogni bozza mostra se ha superato tutti i controlli di qualità o se necessita di modifiche. |
@@ -121,21 +125,125 @@ Se un altro rappresentante sta già contattando il prospect, [!DNL Marketo Quali
 
 ### Configurare i punti di contatto {#step-3-generate-and-review-touchpoints}
 
-Dopo aver configurato il targeting, l’intelligenza artificiale analizza l’obiettivo e i criteri di targeting, definisce la cadenza e scrive un prompt per ogni punto di contatto. La cadenza può includere passaggi e-mail, telefonata e LinkedInMail.
+Dopo aver configurato il targeting, l’intelligenza artificiale analizza l’obiettivo e i criteri di targeting, definisce la cadenza e suggerisce il contenuto per ogni punto di contatto. La cadenza può includere passaggi e-mail, telefonata e LinkedInMail.
 
-I punti di contatto utilizzano un layout di sequenza che semplifica la scansione dell’ordine dei passaggi.
+Per configurare un&#39;e-mail durante la creazione del flusso di lavoro, apri **[!UICONTROL Punti di contatto]**, seleziona il relativo passaggio nella sequenza e seleziona **[!UICONTROL Modifica]**. Per modificare un flusso di lavoro esistente, apri **[!UICONTROL Configurazioni]** > **[!UICONTROL Obiettivi e punti di contatto]** e seleziona il passaggio e-mail.
 
-![Punti di contatto](assets/create-workflow-touchpoints.png){width="800" zoomable="yes"}
+![Editor punti di contatto con un oggetto, una copia fissa, un token CRM con testo predefinito, un&#39;istruzione AI e un collegamento di prenotazione](assets/touchpoint-editor-content.png){width="800" zoomable="yes"}
 
-Per leggere il prompt, espandi un punto di contatto e-mail. Il prompt guida l’intelligenza artificiale durante la scrittura dell’e-mail di ogni potenziale cliente, inclusi il tono, la lunghezza, lo stato attivo e CTA.
+L&#39;editor consente di controllare quali parti rimangono fisse e quali cambiano per ciascun prospect:
 
-Per inserire un campo nell&#39;oggetto o nel corpo dell&#39;e-mail, seleziona **[!UICONTROL Personalizza]** nell&#39;editor e-mail. I token CRM e Marketo compilano i valori prospect, con testo di fallback facoltativo per i valori mancanti.
+| Contenuti | Cosa succede per ogni potenziale cliente |
+| --- | --- |
+| Testo fisso | La sua formulazione rimane come scritta. |
+| Token Personalization | Il valore del campo CRM o Marketo selezionato sostituisce il token oppure, se manca il valore, viene utilizzato il relativo testo predefinito. |
+| Domanda sui dati | La risposta dai dati Marketo del potenziale cliente viene inserita nell’e-mail. |
+| Istruzione AI | AI scrive la sezione delimitata utilizzando le istruzioni e il contesto del prospect disponibile. |
+| Collegamento prenotazione | Il collegamento di prenotazione configurato viene inserito con il testo di visualizzazione scelto. |
 
-Per i lead, i token di contatto e di account utilizzano i record collegati del lead. Ad esempio, utilizza un token di qualifica del contatto per personalizzare l’e-mail di un lead con il ruolo del contatto collegato. Il selettore dei token identifica l’oggetto di origine in modo da poter distinguere i campi lead, contatto e account con lo stesso nome.
+Un’e-mail senza istruzioni di intelligenza artificiale è un’e-mail statica: il suo corpo mantiene la formulazione, con i segnaposto di personalizzazione compilati. Non esiste un’impostazione separata per l’e-mail statica. Un soggetto vuoto viene gestito separatamente: AI scrive una riga dell’oggetto per ogni potenziale cliente anche quando hai scritto tu stesso il corpo.
 
-I token CRM per i campi che si collegano a un altro record inseriscono il nome del record, ad esempio il nome della campagna, anziché il relativo ID.
+Per visualizzare una spiegazione interattiva dell&#39;editor senza modificare il contenuto, espandere **[!UICONTROL Visualizza come funziona]**.
 
-Per inserire il collegamento di prenotazione, selezionare **[!UICONTROL Prenotazione riunione]** e immettere il testo del collegamento. Lascia vuoto il testo per mostrare **[!UICONTROL Prenota una riunione]**. Consulta [Prenotazione riunione](#meeting-booking).
+#### Scrivi l’oggetto e il corpo
+
+1. Per utilizzare un oggetto personalizzato, immetterlo in **[!UICONTROL Oggetto]**.
+
+   Puoi includere i token di personalizzazione nell’oggetto. Lascia vuoto l’oggetto se vuoi che AI lo scriva per ogni potenziale cliente.
+
+1. Immettere il corpo del testo che si desidera mantenere invariato.
+1. Utilizza la barra degli strumenti di formattazione per applicare enfasi, elenchi, allineamento o collegamenti.
+1. Aggiungi token di personalizzazione, domande sui dati o sezioni scritte da IA in cui il contenuto dovrebbe variare.
+
+La firma e-mail configurata in [Impostazioni profilo](profile-settings.md#email-settings) viene aggiunta automaticamente. Evita di digitare la stessa firma in ogni punto di contatto.
+
+#### Inserire token di personalizzazione e testo di fallback
+
+Utilizza i token per i valori già esistenti in CRM o Marketo, anziché richiedere ad AI di inventare un nome, un titolo o un’azienda.
+
+1. Posizionare il cursore nel punto in cui il valore dovrebbe comparire nell&#39;oggetto o nel corpo.
+1. Select **[!UICONTROL Personalizza]**, quindi scegli **[!UICONTROL CRM]** o **[!UICONTROL Marketo]**.
+1. Cerca o sfoglia i campi disponibili e seleziona un token.
+
+   I campi CRM sono raggruppati per oggetto di origine, inclusi **[!UICONTROL Lead]**, **[!UICONTROL Contact]** e **[!UICONTROL Account]**. Controllare l&#39;origine quando più oggetti hanno campi con lo stesso nome.
+
+1. Per gestire un valore di campo mancante, immettere il testo di fallback in **[!UICONTROL Valore predefinito]** e selezionare **[!UICONTROL Aggiungi valore predefinito]**.
+
+   Ad esempio, utilizza `there` come valore predefinito per un token di nome in modo che il messaggio di saluto indichi `Hello there,` quando il nome risulta mancante.
+
+   ![Editor di valori predefiniti per un token di nome CRM con testo di fallback](assets/touchpoint-token-fallback.png){width="800" zoomable="yes"}
+
+1. Per cambiare il fallback in un secondo momento, seleziona il token inserito, modifica **[!UICONTROL Valore predefinito]** e seleziona **[!UICONTROL Aggiorna]**.
+
+È inoltre possibile digitare `/` nell&#39;oggetto o nel corpo per aprire l&#39;inserimento del token.
+
+Per i lead, i token di contatto e di account utilizzano i record collegati del lead. Ad esempio, utilizza un token di qualifica del contatto per personalizzare l’e-mail di un lead con il ruolo del contatto collegato. I token CRM per i campi che si collegano a un altro record inseriscono il nome del record, ad esempio il nome della campagna, anziché il relativo ID.
+
+#### Inserire una domanda di dati
+
+Utilizza una domanda sui dati quando hai bisogno di una risposta sull’attività Marketo del potenziale cliente, anziché su un singolo campo memorizzato. Ad esempio, chiedi informazioni sul coinvolgimento significativo più recente del potenziale cliente o sull’ultimo evento a cui ha partecipato.
+
+1. Posiziona il cursore nel punto in cui deve comparire la risposta e seleziona **[!UICONTROL Personalizza]** > **[!UICONTROL Marketo]**.
+
+   ![Menu di personalizzazione di Marketo con domande sui dati suggerite e l&#39;opzione Scrivi la tua domanda](assets/touchpoint-marketo-questions.png){width="800" zoomable="yes"}
+
+1. Select ha suggerito una domanda, ad esempio **[!UICONTROL Recente]**, oppure selezionare **[!UICONTROL Scrivi la domanda]** e digita la domanda nel segnaposto inserito.
+1. Visualizza in anteprima il punto di contatto per i potenziali clienti con e senza attività rilevanti prima di utilizzare la risposta in outreach.
+
+Conserva la copia circostante appropriata per la risposta. Una domanda inserisce una risposta nella posizione corretta; utilizza un’istruzione AI invece di quando desideri che AI scriva una frase o un paragrafo completo.
+
+#### Aggiungere sezioni scritte da IA
+
+Utilizza le istruzioni AI solo per le parti che devono essere scritte per ogni potenziale cliente. Conserva la dicitura approvata al di fuori delle istruzioni.
+
+1. Per aggiungere una nuova istruzione, posizionare il cursore nel corpo e selezionare **[!UICONTROL Scrivi con IA]**.
+1. Immetti cosa deve scrivere AI nella sezione evidenziata.
+
+   Ad esempio, immettere `Write one brief sentence about lead qualification for a software marketing leader. Use no claims about recent activity.`
+
+1. Per trasformare il testo esistente in un&#39;istruzione, selezionare il testo e selezionare **[!UICONTROL Scrivi con IA]**.
+1. Visualizza l’anteprima del messaggio e-mail per controllare sia la sezione scritta con IA che la copia fissa intorno a essa.
+
+L’editor mostra un conteggio dei token di personalizzazione e delle istruzioni AI sotto il corpo. Utilizza l’evidenziazione e i conteggi per verificare che il testo che intendi inviare letteralmente non sia stato contrassegnato come istruzione AI.
+
+Per modificare le istruzioni di scrittura condivise, seleziona **[!UICONTROL Personalizza stile di scrittura]** sopra la sequenza, quindi apri **[!UICONTROL Istruzioni e-mail]** nelle impostazioni del profilo. Vedi [Contesto di bozza e-mail](profile-settings.md#email-drafting-context).
+
+#### Inserisci il collegamento per la prenotazione
+
+Configura il collegamento di prenotazione in [Impostazioni profilo](profile-settings.md#calendar-configuration) prima di utilizzarlo in outreach.
+
+1. Posizionare il cursore nel punto desiderato per il collegamento e selezionare **[!UICONTROL Inserisci collegamento prenotazione]**.
+1. In **[!UICONTROL Visualizza come]** immettere il testo che il destinatario deve visualizzare.
+
+   Immettere ad esempio `Explore lead qualification together` o lasciare vuoto il campo per utilizzare **[!UICONTROL Registrare una riunione]**.
+
+1. Select **[!UICONTROL Aggiungi etichetta]**.
+
+Per modificare il testo in un secondo momento, seleziona il segnaposto del collegamento di prenotazione e aggiorna la relativa etichetta. Consulta [Prenotazione riunione](#meeting-booking) per informazioni sul comportamento e il monitoraggio della prenotazione.
+
+#### Visualizzare l’anteprima di un’e-mail per un potenziale cliente
+
+Visualizza in anteprima ogni punto di contatto e-mail prima di aggiungere i potenziali clienti. L’anteprima genera solo un esempio; non invia un’e-mail né registra il prospect selezionato.
+
+1. Nel passaggio e-mail, passa da **[!UICONTROL Modifica]** a **[!UICONTROL Anteprima]**.
+1. Accanto a **[!UICONTROL A]**, selezionare **[!UICONTROL Scegli origine prospect]**.
+1. Scegli **[!UICONTROL Lead]**, **[!UICONTROL Contatti]**, **[!UICONTROL Elenco persone]** o **[!UICONTROL Elementi di rilievo marketing]**, quindi seleziona un potenziale cliente.
+1. Attendi il completamento dell’anteprima, quindi controlla l’oggetto e il corpo risolti.
+
+   Controlla la formulazione fissa, i valori dei token, il testo di fallback, le risposte ai dati e le sezioni scritte da IA. Verifica inoltre che un collegamento di prenotazione configurato e la firma vengano visualizzati come previsto.
+
+   ![Anteprima punto di contatto completata per un prospect fittizio, con un saluto di fallback e una frase scritta da IA](assets/touchpoint-preview-result.png){width="800" zoomable="yes"}
+
+1. Per perfezionare il risultato, torna a **[!UICONTROL Modifica]**, modifica il contenuto e passa di nuovo a **[!UICONTROL Anteprima]**.
+1. Ripeti l’operazione con alcuni potenziali clienti, compresi quelli con valori di campo mancanti.
+
+>[!NOTE]
+>
+>Un’anteprima non è l’e-mail finale salvata per l’invio. Le e-mail finali vengono generate quando aggiungi dei potenziali clienti e i dati o il contesto aggiornati dei potenziali clienti possono modificare il contenuto. L&#39;anteprima non sostituisce [la revisione e l&#39;approvazione delle e-mail finali](#review-and-refine-generated-emails).
+
+#### Impostare il ritardo del punto di contatto
+
+In **[!UICONTROL Invia]**, seleziona **[!UICONTROL Ora]** per non attendere. Per aggiungere un ritardo, selezionare **[!UICONTROL Dopo]**, immettere un importo e scegliere **[!UICONTROL Giorni]**, **[!UICONTROL Ore]** o **[!UICONTROL Minuti]**. Il ritardo è relativo all’iscrizione al primo punto di contatto o al completamento del punto di contatto precedente per i passaggi successivi. La finestra di invio del flusso di lavoro controlla ancora quando è possibile inviare le e-mail.
 
 #### Rigenera la cadenza
 
@@ -145,17 +253,15 @@ Se la cadenza non è quella desiderata, selezionare **[!UICONTROL Rigenera]** e 
 * `Lead with an executive briefing offer in the first email`
 * `Add a nurture touch focused on a relevant case study`
 
-AI riscrive la frequenza completa in base alle istruzioni. Per regolare un punto di contatto e-mail, modificane il prompt invece di rigenerare l’intera cadenza.
-
-Imposta un ritardo del punto di contatto in giorni, ore e minuti. Imposta giorni, ore e minuti su `0` per inviare il punto di contatto senza alcuna attesa dopo l’iscrizione o il completamento del punto di contatto precedente. Utilizza un ritardo più lungo per spaziare i punti di contatto successivi all’interno della cadenza.
+AI riscrive la frequenza completa in base alle istruzioni. Per regolare un punto di contatto e-mail, modificane il contenuto invece di rigenerare l’intera cadenza.
 
 #### Utilizzare il Knowledge Center nei prompt
 
-Se l&#39;organizzazione ha creato un playbook del [Centro informazioni](admin-settings.md#knowledge-center), fare riferimento al file nel prompt. Denomina il documento e descrivi il contesto da utilizzare. Immettere ad esempio `Use the ABC positioning guide from the Knowledge Center and focus on the security value proposition`.
+Se la tua organizzazione ha creato un playbook del [Centro conoscenze](admin-settings.md#knowledge-center), fai riferimento a esso in un&#39;istruzione AI. Denomina il documento e descrivi il contesto da utilizzare. Immettere ad esempio `Use the ABC positioning guide from the Knowledge Center and focus on the security value proposition`.
 
-Quando la cadenza e i prompt sono pronti, continua con le impostazioni.
+Quando la cadenza e il contenuto sono pronti, continua con le impostazioni.
 
-Affina i prompt dei punti di contatto prima di generare le e-mail dei potenziali clienti. IA utilizza questi prompt per ogni prospect selezionato.
+Perfeziona e visualizza in anteprima il contenuto dei punti di contatto prima di generare e-mail per potenziali clienti. Lo stesso modello viene utilizzato per ogni prospect selezionato.
 
 ### Configurare le impostazioni del flusso di lavoro in uscita {#step-4-configure-outbound-workflow-settings}
 
@@ -166,12 +272,12 @@ La sezione **[!UICONTROL Impostazioni]** controlla il funzionamento del flusso d
 1. Rivedi il nome del flusso di lavoro in uscita **&#x200B;**&#x200B;e modificalo se necessario.
 1. In **[!UICONTROL Numero massimo di potenziali clienti per flusso di lavoro in uscita]**, confermare il numero massimo di potenziali clienti che il flusso di lavoro in uscita può gestire contemporaneamente.
 1. Imposta la **[!UICONTROL finestra di invio]** per le ore in cui le e-mail in uscita possono essere inviate.
-1. Select i giorni della settimana in cui le e-mail possono essere inviate. Per evitare gli invii di fine settimana, seleziona solo i giorni della settimana invece di utilizzare un&#39;impostazione **[!UICONTROL Ignora fine settimana]** separata.
+1. Seleziona i giorni della settimana in cui le e-mail possono essere inviate. Per evitare gli invii di fine settimana, seleziona solo i giorni della settimana invece di utilizzare un&#39;impostazione **[!UICONTROL Ignora fine settimana]** separata.
 1. Scegli se inviare durante le ore più attive di ogni prospect.
 1. Per interrompere automaticamente i punti di contatto di follow-up quando un prospect registra una riunione, attivare **[!UICONTROL Pausa prenotazione riunione]**.
 1. Scegli se utilizzare il fuso orario di ogni prospect o il flusso di lavoro in uscita **[!UICONTROL fuso orario]** per la tempistica di invio. Se utilizzi il fuso orario del flusso di lavoro in uscita, verifica che corrisponda al pubblico.
 1. In **[!UICONTROL Autorizzazioni]**, mantieni **[!UICONTROL Privato]** (impostazione predefinita) o seleziona **[!UICONTROL Condiviso con tutti]**. Per ulteriori dettagli, vedere [Condividere un flusso di lavoro in uscita](#share-an-outbound-workflow).
-1. Select **[!UICONTROL Salva e aggiungi prospect]** per aprire la visualizzazione di selezione dei prospect.
+1. Seleziona **[!UICONTROL Salva e aggiungi prospect]** per aprire la visualizzazione di selezione del prospect.
 
 Per ripristinare i valori predefiniti della finestra di invio, del fuso orario, dei giorni, delle regole di completamento e fuori sede, della visibilità e della cadenza dei suggerimenti, attivare **[!UICONTROL Ripristina impostazioni predefinite]**. Il nome del flusso di lavoro in uscita viene lasciato invariato.
 
@@ -188,7 +294,7 @@ Puoi anche aggiungere lead a un flusso di lavoro in uscita esistente da un [elen
    Le righe in genere includono il nome del potenziale cliente, l’account, l’e-mail, la qualifica professionale, lo stato del coinvolgimento e lo stato del potenziale cliente.
 
 1. Regolare i filtri qui se è necessario espandere o restringere l’elenco.
-1. Select potenziali clienti utilizzando le caselle di controllo.
+1. Seleziona i potenziali clienti utilizzando le caselle di controllo.
 
    Utilizza la casella di controllo seleziona tutto per selezionare i potenziali clienti in blocco. Per selezionare un intervallo, selezionare un prospect, quindi tenere premuto Maiusc e selezionarne un altro per includere i prospect idonei tra loro nell&#39;ordine di elenco corrente.
 
@@ -200,7 +306,7 @@ IA genera un’e-mail personalizzata per ogni potenziale cliente e punto di cont
 
 La pagina **[!UICONTROL Rivedi punti di contatto]** mostra lo stato di avanzamento durante la scrittura, il controllo e il punteggio delle bozze. Il riepilogo **[!UICONTROL Generation]** mostra il numero di bozze dei potenziali clienti pronte mentre il resto è ancora in fase di scrittura. Il grafico viene compilato al termine dei controlli e la pagina viene aggiornata automaticamente senza aggiornamento. Per continuare a lavorare durante la generazione, selezionare **[!UICONTROL Notifica quando pronto]**.
 
-Per ogni potenziale cliente, l’intelligenza artificiale combina il prompt del punto di contatto con i dati di persone e account, la cronologia del coinvolgimento e le notizie recenti per produrre un oggetto e un corpo.
+Per ogni potenziale cliente, Marketo Qualifier risolve i token di personalizzazione e le domande sui dati del punto di contatto e genera eventuali sezioni scritte dall’intelligenza artificiale. Le istruzioni di intelligenza artificiale possono utilizzare i dati di persone e account, la cronologia del coinvolgimento e le notizie recenti. Il testo fisso al di fuori di queste istruzioni rimane come scritto.
 
 Le e-mail generate utilizzano qualsiasi dato aggiuntivo salvato su un potenziale cliente, inclusi [campi personalizzati importati con il potenziale cliente](prospects.md#build-your-prospect-list), pertanto le bozze sono più rilevanti. Non esiste un elenco fisso di campi supportati e i campi nuovi o personalizzati funzionano senza configurazioni aggiuntive. L’intelligenza artificiale utilizza questi dati quando sono rilevanti; se un potenziale cliente non ha dati aggiuntivi, la generazione di e-mail funziona come prima.
 
@@ -405,7 +511,7 @@ Nella [Posta in uscita](email-outbox.md) sono elencate le e-mail automatizzate i
 La pagina di prenotazione personale in [!DNL Adobe Marketo Qualifier] consente ai potenziali clienti di pianificare il tempo con te utilizzando gli orari aperti dal calendario di Outlook o Google connesso. Le ore vengono visualizzate nel fuso orario del prospect.
 
 * **Collegamenti prenotazione** - Connetti il calendario e imposta la disponibilità in [Impostazioni profilo](profile-settings.md#calendar-configuration). Marketo Qualifier crea il collegamento di prenotazione e lo aggiunge alle e-mail del flusso di lavoro in uscita. Non è necessario creare, incollare o gestire un URL di pianificazione.
-* **Inserimento cadenza** - Marketo Qualifier inserisce il collegamento di prenotazione nei punti rilevanti di una cadenza. Per inserirlo personalmente, seleziona **[!UICONTROL Prenotazione riunione]** nell&#39;editor e-mail e immetti il testo del collegamento oppure lascialo vuoto per mostrare **[!UICONTROL Prenotare una riunione]**.
+* **Inserimento cadenza** - Marketo Qualifier inserisce il collegamento di prenotazione nei punti rilevanti di una cadenza. Per inserirlo personalmente, seleziona **[!UICONTROL Inserisci collegamento prenotazione]** nell&#39;editor punti di contatto e immetti il tuo testo in **[!UICONTROL Visualizza come]**, oppure lascialo vuoto per mostrare **[!UICONTROL Prenota una riunione]**. Consulta [Inserire il collegamento per la prenotazione](#insert-your-booking-link).
 * **Pausa prenotazione** - Quando un prospect registra una riunione, **[!UICONTROL Pausa prenotazione riunione]** interrompe ulteriori follow-up. Vedere [Passaggio 4: Configurare le impostazioni del flusso di lavoro in uscita](#step-4-configure-outbound-workflow-settings).
 
 I potenziali clienti immettono i propri dati in un breve modulo di prenotazione e scelgono un orario disponibile. I dettagli del modulo vengono salvati nel prospect in Marketo Qualifier e inviati a [!DNL Marketo Engage]. Dopo la prenotazione, il potenziale cliente riceve l’e-mail di conferma configurata nel tuo profilo. Nella conferma è possibile includere un collegamento alla riunione di Microsoft Teams.
@@ -419,7 +525,8 @@ Le riunioni prenotate vengono registrate anche sulla persona corrispondente in M
 ## Best practice per i flussi di lavoro in uscita
 
 * **Definisci un obiettivo specifico.** Il targeting, la cadenza e le e-mail derivano tutti dall’obiettivo. Indicare il risultato che si desidera ottenere con il flusso di lavoro in uscita.
-* **Finalizza i prompt dei punti di contatto prima della generazione per singolo prospect.** Rivedi le istruzioni condivise prima di generare le bozze. Per perfezionare le bozze esistenti per diversi potenziali clienti, utilizzare **[!UICONTROL Riscrivi]**.
+* **Finalizzare il contenuto dei punti di contatto prima della generazione per singolo prospect.** Prima di generare le bozze, controlla quali parti sono fisse e quali sono istruzioni AI. Per perfezionare le bozze esistenti per diversi potenziali clienti, utilizzare **[!UICONTROL Riscrivi]**.
+* **Anteprima di ogni punto di contatto e-mail con alcuni potenziali clienti.** Prima di aggiungere potenziali clienti, controlla i token, il testo di fallback e le sezioni scritte da IA, compresi i casi in cui mancano i valori dei campi o l’attività.
 * **Usa il ragionamento come controllo qualità.** Se viene enfatizzato il segnale sbagliato o se manca un segnale rilevante, modifica l’e-mail o riscrivi le bozze selezionate con istruzioni più chiare.
 * **Corrispondenza tra lo strumento di modifica e la modifica.** Utilizza modifiche dirette per la formulazione e il tono. Utilizza **[!UICONTROL Genera con IA]** per la ristrutturazione o la ridefinizione dei frame.
 * **Approva solo ciò che hai rivisto.** Espandi i punti di contatto, leggi il contenuto e perfeziona eventualmente prima dell’iscrizione.
