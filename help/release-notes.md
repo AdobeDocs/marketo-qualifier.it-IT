@@ -9,9 +9,9 @@ product_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1b13b182b776816186d45362d06076d94d69eb68
+source-git-commit: 92d32a16dfd0db17d152b5c50deea23c08e0c55f
 workflow-type: tm+mt
-source-wordcount: '1185'
+source-wordcount: '1228'
 ht-degree: 8%
 ---
 # Note sulla versione di [!DNL Adobe Marketo Qualifier]
@@ -20,6 +20,7 @@ ht-degree: 8%
 
 È necessario determinare la data di pubblicazione di questi aggiornamenti.
 
+* Scrivi le e-mail dei punti di contatto nel nuovo editor utilizzando una copia fissa, sezioni scritte da AI o entrambe. Personalizza soggetti e corpi con token CRM e Marketo e testo di fallback, inserisci il collegamento di prenotazione e visualizza in anteprima l’e-mail di un potenziale cliente prima di aggiungere potenziali clienti. [Ulteriori informazioni](outbound-workflows.md#step-3-generate-and-review-touchpoints).
 * Revisione delle bozze sulla pagina riprogettata Revisione dei punti di contatto. Scopri quali potenziali clienti hanno superato tutti i controlli, sono stati segnalati per la revisione o non sono stati generati e confronta i punteggi tra cinque controlli di qualità. Utilizza un feedback specifico per correggere le bozze, saltare la revisione quando una bozza è adatta come scritta o riscrivere le bozze per i potenziali clienti selezionati. [Ulteriori informazioni](outbound-workflows.md#review-and-refine-generated-emails).
 * Le schede Panoramica in Flussi di lavoro in uscita e Prestazioni in uscita si aprono sui risultati e mostrano gli stessi numeri di Prospettive attive e Riunioni prenotate per lo stesso filtro e periodo di tempo. Deseleziona il filtro per visualizzare l’intera organizzazione. Ordina la tabella Campagne nelle prestazioni in uscita in base a qualsiasi colonna. [Ulteriori informazioni](performance.md#overview-tab).
 
